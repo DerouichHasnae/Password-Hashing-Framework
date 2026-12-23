@@ -1,0 +1,4 @@
+algorithme,repetitions,pic_moyen_MiB,pic_minimum_MiB,pic_maximum_MiB,pic_median_MiB,ecart_type_MiB
+bcrypt,10,0.094,0.047,0.141,0.109,0.034
+scrypt,10,16.133,16.062,16.188,16.148,0.044
+argon2id,10,19.087,19.062,19.141,19.062,0.037

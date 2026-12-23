@@ -1,0 +1,7 @@
+algorithme,operation,repetitions,moyenne_ms,minimum_ms,maximum_ms,mediane_ms,ecart_type_ms,taille_hash_caracteres
+bcrypt,Hashage,30,256.422,232.011,595.855,234.454,69.538,60
+bcrypt,Verification,30,235.657,232.059,296.176,232.913,11.608,60
+scrypt,Hashage,30,143.134,140.703,151.09,142.22,2.627,114
+scrypt,Verification,30,141.732,140.829,151.646,141.381,1.922,114
+argon2id,Hashage,30,16.355,16.046,18.222,16.282,0.396,97
+argon2id,Verification,30,16.159,15.951,16.422,16.124,0.131,97
